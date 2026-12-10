@@ -1,10 +1,10 @@
 {
   "_source": "eloratings.net",
-  "_updated": "2026-12-09",
+  "_updated": "2026-12-10",
   "elo": {
     "Mexique": 1841,
     "Corée du Sud": 1723,
-    "Afrique du Sud": 1592,
+    "Afrique du Sud": 1593,
     "Tchéquie": 1647,
     "Canada": 1762,
     "Suisse": 1976,
@@ -16,7 +16,7 @@
     "Haïti": 1545,
     "Etats-Unis": 1810,
     "Paraguay": 1856,
-    "Australie": 1773,
+    "Australie": 1772,
     "Turquie": 1750,
     "Allemagne": 1953,
     "Equateur": 1856,
@@ -44,11 +44,11 @@
     "Jordanie": 1644,
     "Portugal": 2005,
     "Colombie": 1987,
-    "Ouzbékistan": 1646,
+    "Ouzbékistan": 1645,
     "RD Congo": 1675,
     "Angleterre": 2182,
     "Croatie": 1858,
-    "Panama": 1661,
+    "Panama": 1649,
     "Ghana": 1515
   }
 }
